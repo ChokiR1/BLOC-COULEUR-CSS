@@ -1,0 +1,75 @@
+/*Reset du CSS pour tout les navigateurs*/
+html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: antiquewhite;
+}
+/*en tête*/
+header{
+    background-color: rgb(230, 187, 0);
+    padding: 1rem;
+    text-align: center;
+    font-size: 30px;
+}
+/*navigation*/
+nav{
+   margin-top: 20px;
+   background-color: rgb(93, 126, 55);
+   padding: 1rem;
+   text-align: center;
+   font-size: 30px;
+}
+/*parent du bmoc main*/
+#main-parent{
+    width: 100%;
+    display: flex;
+}
+main{
+   margin-top: 20px;
+   width: 70%;
+   background-color: rgb(55, 75, 126);
+   padding: 1rem;
+   text-align: center;
+   font-size: 30px;
+}
+.section{
+    margin-top: 20px;
+    background-color: rgb(124, 55, 126);
+    padding: 1rem;
+    text-align: center;
+    font-size: 30px;
+}
+aside{
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 30%;
+    background-color: rgb(76, 45, 58);
+    padding: 1rem;
+    text-align: center;
+    font-size: 30px;
+}
+footer{
+    margin-top: 20px;
+    background-color: rgb(50, 46, 42);
+    padding: 1rem;
+    text-align: center;
+    font-size: 30px;
+}
+/*RWD*/
+@media screen and (max-width: 800px) {
+    #main-parent {
+        width: 100%;
+        display: block;
+    }
+    main, aside {
+        width: 100%;
+    }
+    aside{
+        width: 100%;
+        margin: 20px 0 0 0;
+    }
+    .section{
+        margin-right: 40px;
+    }
+}
